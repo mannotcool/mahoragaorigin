@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mahoragaorigin",
+  "version": "1.0.0",
+  "name": "Mahoraga Origin",
+  "entrypoints": {
+    "main":   ["nick.mahoragaorigin.Mahoragaorigin"],
+    "client": ["nick.mahoragaorigin.MahoragaoriginClient"]
+  },
+  "mixins": [
+    "mahoragaorigin.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "origins": "*"
+  }
+}

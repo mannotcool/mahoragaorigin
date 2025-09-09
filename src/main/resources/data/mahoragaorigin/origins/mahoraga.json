@@ -1,0 +1,14 @@
+{
+  "name": "Mahoraga",
+  "description": "The Divine General. You adapt to danger and overcome it.",
+  "author": "mahoragaorigin",
+  "impact": 3,
+  "unchooseable": false,
+  "order": 10,
+  "icon": "minecraft:nether_star",
+  "powers": [
+    "mahoragaorigin:iron_will",
+    "mahoragaorigin:heavy_burden",
+    "mahoragaorigin:adapt"
+  ]
+}
